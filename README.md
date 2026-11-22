@@ -87,7 +87,7 @@ Open the **Call Sheet** tab in ComfyUI's left sidebar. Type your LoRA trigger on
 
 ## Optional: web page on GitHub Pages
 
-The same sheet can be published as a web page. In the repo, go to Settings → Pages → Source: **GitHub Actions**, then run **Publish web sheet to GitHub Pages** from the Actions tab. The sheet appears at `https://HyperFabrications.github.io/comfyui-call-sheet/`.
+The same sheet can be published as a web page. In the repo, go to Settings → Pages → Source: **GitHub Actions**, then run **Publish web sheet to GitHub Pages** from the Actions tab. The sheet appears at `https://hyperfabrications.github.io/comfyui-call-sheet/`.
 
 ## Optional: publish to the Comfy Registry
 
