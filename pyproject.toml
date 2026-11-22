@@ -6,7 +6,7 @@ license = { file = "LICENSE" }
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/HyperFabrications/comfyui-krea-pose-sheet"
+Repository = "https://github.com/HyperFabrications/comfyui-call-sheet"
 
 [tool.comfy]
 PublisherId = "REPLACE_WITH_YOUR_PUBLISHER_ID"
