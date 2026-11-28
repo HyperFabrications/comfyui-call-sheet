@@ -1,7 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-11-28",
   "changelog": [
+    {
+      "date": "2026-11-28",
+      "text": "New Prompt rules tab: the 11 rules every prompt here follows, plus optional scene questions you can fill in and copy as a block."
+    },
     {
       "date": "2026-11-24",
       "text": "86 new frames from reference carousels in 18 new sets: 24 SFW, 26 Suggestive and 36 Boudoir."
