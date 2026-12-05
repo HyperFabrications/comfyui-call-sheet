@@ -1,7 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-12-05",
   "changelog": [
+    {
+      "date": "2026-12-05",
+      "text": "New set Sunlit film: six summer shots in hard sun, backlit windows and pool light with a 35mm color negative look, as a Boudoir version and a SFW version."
+    },
     {
       "date": "2026-11-28",
       "text": "New Prompt rules tab: the 11 rules every prompt here follows, plus optional scene questions you can fill in and copy as a block."
@@ -150,7 +154,8 @@
         "RugBoudoir",
         "LegWarmerBoudoir",
         "OrangePhone",
-        "BlackStraps"
+        "BlackStraps",
+        "SunFilmB"
       ]
     },
     {
@@ -216,7 +221,8 @@
         "WinterPond",
         "PinkPhone",
         "LegWarmers",
-        "Backstage"
+        "Backstage",
+        "SunFilm"
       ]
     },
     {
@@ -267,6 +273,8 @@
     }
   ],
   "sets": {
+    "SunFilm": "Sunlit film",
+    "SunFilmB": "Sunlit film",
     "WhiteShirtBW": "White shirt, black and white",
     "ParisKitchen": "Paris kitchen",
     "WinterPond": "Winter pond",
@@ -7282,6 +7290,102 @@
       "title": "Propped on an elbow, close",
       "text": "[trigger] in a dramatic studio boudoir photo, lying on her side propped on one elbow, gazing into the lens. Wearing black strappy lingerie with a bow trimmed bra, black opera gloves and black stockings. A dark studio backdrop meeting a white floor. Medium shot at floor level, 50mm lens feel. A single hard spotlight from above, sharp falloff into shadow. Deep black and clean white palette, high fashion finish with fine grain.",
       "added": "2026-11-24"
+    },
+    {
+      "id": "SU1",
+      "tab": "sfw",
+      "set": "SunFilm",
+      "title": "Backlit balcony doorway",
+      "text": "[trigger] in a candid summer film photo, standing in an open wooden balcony doorway, one hand raised to the back of her head, weight on one leg, glancing back over her shoulder at the camera with a faint smile. Wearing a plain white cotton camisole with the straps slipping off one shoulder, her hair damp and tousled. Behind her a white stone balustrade, a sunlit garden and hazy hills, the door frame dark and close on both sides. Medium shot from the side at eye level, 50mm lens feel, shallow depth of field, the garden turning to soft round bokeh. Strong afternoon sun from behind the doorway rims her hair and shoulder in gold while her face and torso fall into soft warm shadow. Warm honey and cream palette with one green accent, Kodak Portra 400 look, fine grain, gentle highlight bloom and milky lifted blacks.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "SU2",
+      "tab": "sfw",
+      "set": "SunFilm",
+      "title": "Window light, ladder back chair",
+      "text": "[trigger] in a quiet sunlit film photo, sitting sideways on a wooden ladder back chair beside an open casement window, knees together, one forearm resting along the chair back, turning her head to look at the camera over her shoulder. Wearing an oatmeal knit camisole, her hair loose and slightly wavy. A whitewashed plaster wall, a cream curtain stirring at the window and a tangle of leafy trees outside. Medium wide shot from behind and to the side at eye level, 35mm lens feel, the shaded room dark in the foreground. Bright summer sun through the open window as the only source, the leaves behind her glowing as round bokeh and a warm glow on her hair and shoulder. Warm amber, cream and leaf green palette, 35mm color negative look, fine grain, soft focus and halation around the highlights.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "SU3",
+      "tab": "sfw",
+      "set": "SunFilm",
+      "title": "Green beach pergola",
+      "text": "[trigger] in a bright seaside film photo, standing in profile under a weathered green wooden beach pergola, one hand flat against a post, head turned toward the sea. Wearing a white linen shirt hanging open over a plain black one piece swimsuit. Pale sand, a hazy blue sea and a dark rocky headland behind her, thin slats of sun falling through the roof above. Medium full shot at eye level, 50mm lens feel, the post and roof framing her. Hard late morning sun from behind and above, a bright haze over the sea and a warm rim on her shoulder and hair. Sun bleached cream and sand palette with one deep green accent, Kodak Ektar look, fine grain and slightly soft focus.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "SU4",
+      "tab": "sfw",
+      "set": "SunFilm",
+      "title": "Pool ladder look back",
+      "text": "[trigger] in a hot summer film photo, sitting on the pool edge and gripping the curved chrome rail of a pool ladder with one hand, her wet hair slicked back, looking straight at the camera over her shoulder. Wearing a plain dark green one piece swimsuit, water drops on her shoulders. A bright turquoise pool with rippling light lines, pale stone coping beneath her. Medium shot from slightly above and behind, 50mm lens feel, the chrome rails sharp in the foreground. Hard high sun from the upper right throws crisp shadows under her arm and onto the coping and sparkles in the water. Saturated turquoise against warm skin and sandstone, Kodak Portra 160 look, fine grain, deep teal shadows and bright but not clipped highlights.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "SU5",
+      "tab": "sfw",
+      "set": "SunFilm",
+      "title": "Face to the sun on a towel",
+      "text": "[trigger] in a sun drenched film photo, sitting on a white terry towel spread over a pebble beach, leaning back on one hand with her head tilted up and her eyes closed, one knee raised. Wearing a simple tan bikini, her wet wavy hair falling behind her and drops of water on her shoulders. Round grey and brown pebbles all around, the towel bright white in the sun. Medium shot from a high angle, 50mm lens feel, the pebbles softening into bokeh at the top of the frame. Hard direct midday sun from the upper left, crisp shadows under her chin, arm and knee. Warm peach skin, white towel and muted pebble palette, Kodak Portra 400 look, visible fine grain and a slight warm glow in the highlights.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "SU6",
+      "tab": "sfw",
+      "set": "SunFilm",
+      "title": "Pool lounger drift",
+      "text": "[trigger] in a lazy summer film photo, lying face down across a pale yellow inflatable pool lounger, her cheek resting on her folded arm, one arm trailing into the water, eyes half closed. Wearing a plain white swimsuit, wet hair tucked behind her ear and water droplets beading on the lounger and her back. Bright turquoise pool water with curved lines of light on the surface. Wide shot from above at a steep angle, 35mm lens feel, the lounger running diagonally across the frame. Hard overhead sun, water reflections moving across her arm, warm light on the yellow vinyl. Turquoise, lemon yellow and honey skin palette, 35mm color negative look, fine grain and slightly lifted blacks.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "SB1",
+      "tab": "boudoir",
+      "set": "SunFilmB",
+      "title": "Backlit balcony doorway, bare",
+      "text": "[trigger] in a candid summer film nude photo, standing in an open wooden balcony doorway, one hand raised to the back of her head, glancing back over her bare shoulder at the camera with a faint smile, nude, her damp hair tousled. Nothing but the soft shadow of the doorway and the light across her skin. Behind her a white stone balustrade, a sunlit garden and hazy hills, the door frame dark and close on both sides. Medium shot from the side at eye level, 50mm lens feel, shallow depth of field, the garden turning to soft round bokeh. Strong afternoon sun from behind the doorway rims her hair and shoulder in gold while her face and torso fall into soft warm shadow. Warm honey and cream palette with one green accent, Kodak Portra 400 look, fine grain, gentle highlight bloom and milky lifted blacks.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "SB2",
+      "tab": "boudoir",
+      "set": "SunFilmB",
+      "title": "Window light, ladder back chair, bare",
+      "text": "[trigger] in a quiet sunlit film nude photo, nude, sitting sideways on a wooden ladder back chair beside an open casement window, knees together, one forearm resting along the chair back, turning her head to look at the camera over her bare shoulder, her hair loose and slightly wavy. A whitewashed plaster wall, a cream curtain stirring at the window and a tangle of leafy trees outside. Medium wide shot from behind and to the side at eye level, 35mm lens feel, the shaded room dark in the foreground. Bright summer sun through the open window as the only source, the leaves behind her glowing as round bokeh and a warm glow along her back and hair. Warm amber, cream and leaf green palette, 35mm color negative look, fine grain, soft focus and halation around the highlights.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "SB3",
+      "tab": "boudoir",
+      "set": "SunFilmB",
+      "title": "Green beach pergola, bare",
+      "text": "[trigger] in a bright seaside film nude photo, nude, standing in profile with her back to the camera under a weathered green wooden beach pergola, one hand flat against a post, head turned toward the sea. Pale sand, a hazy blue sea and a dark rocky headland behind her, thin slats of sun falling through the roof above. Medium full shot at eye level, 50mm lens feel, the post and roof framing her. Hard late morning sun from behind and above, a bright haze over the sea and a warm rim on her shoulder and hair. Sun bleached cream and sand palette with one deep green accent, Kodak Ektar look, fine grain and slightly soft focus.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "SB4",
+      "tab": "boudoir",
+      "set": "SunFilmB",
+      "title": "Pool ladder look back, bare",
+      "text": "[trigger] in a hot summer film nude photo, nude, sitting on the pool edge and gripping the curved chrome rail of a pool ladder with one hand, her wet hair slicked back, looking straight at the camera over her shoulder, water drops on her bare shoulders and back. A bright turquoise pool with rippling light lines, pale stone coping beneath her. Medium shot from slightly above and behind, 50mm lens feel, the chrome rails sharp in the foreground. Hard high sun from the upper right throws crisp shadows under her arm and onto the coping and sparkles in the water. Saturated turquoise against warm skin and sandstone, Kodak Portra 160 look, fine grain, deep teal shadows and bright but not clipped highlights.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "SB5",
+      "tab": "boudoir",
+      "set": "SunFilmB",
+      "title": "Face to the sun on a towel, bare",
+      "text": "[trigger] in a sun drenched film nude photo, nude, sitting on a white terry towel spread over a pebble beach, leaning back on one hand with her head tilted up and her eyes closed, one knee raised, her wet wavy hair falling behind her and drops of water on her shoulders and chest. Round grey and brown pebbles all around, the towel bright white in the sun. Medium shot from a high angle, 50mm lens feel, the pebbles softening into bokeh at the top of the frame. Hard direct midday sun from the upper left, crisp shadows under her chin, arm and knee. Warm peach skin, white towel and muted pebble palette, Kodak Portra 400 look, visible fine grain and a slight warm glow in the highlights.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "SB6",
+      "tab": "boudoir",
+      "set": "SunFilmB",
+      "title": "Pool lounger drift, bare",
+      "text": "[trigger] in a lazy summer film nude photo, nude, lying face down across a pale yellow inflatable pool lounger, her cheek resting on her folded arm, one arm trailing into the water, eyes half closed, wet hair tucked behind her ear and water droplets beading on the lounger and her back. Bright turquoise pool water with curved lines of light on the surface. Wide shot from above at a steep angle, 35mm lens feel, the lounger running diagonally across the frame. Hard overhead sun, water reflections moving across her arm, warm light on the yellow vinyl. Turquoise, lemon yellow and honey skin palette, 35mm color negative look, fine grain and slightly lifted blacks.",
+      "added": "2026-12-05"
     },
     {
       "id": "R1",
